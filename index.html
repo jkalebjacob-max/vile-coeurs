@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vile Coeurs</title>
+    <link rel="icon" href="/assets/logo-lockup.png" />
+    <link rel="preload" as="image" href="/assets/logo-lockup.png" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header" aria-label="Header navigation">
+        <div class="header-row header-row--top">
+          <button type="button" class="logo" id="headerLogoLink" aria-label="Vile Coeurs logo">
+            <img
+              id="headerLogo"
+              class="logo-img"
+              src="/assets/logo-lockup.png"
+              alt="Vile Coeurs"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </button>
+
+          <nav class="nav-left" aria-label="Primary">
+            <a class="nav-link" href="#/shop">SHOP <span class="chev" aria-hidden="true">▼</span></a>
+            <a class="nav-link" href="#/archive">ARCHIVE</a>
+            <a class="nav-link" href="#/support">SUPPORT <span class="chev" aria-hidden="true">&gt;</span></a>
+          </nav>
+
+          <nav class="nav-right" aria-label="Utility">
+            <a class="nav-link" href="#/search">SEARCH</a>
+            <a class="nav-link" href="#/currency">CA/S</a>
+            <a class="nav-link" href="#/bag">BAG</a>
+          </nav>
+        </div>
+
+        <div class="header-row header-row--categories" id="categoryBar" aria-label="Shop categories" hidden>
+          <nav class="categories" aria-label="Product categories">
+            <a class="cat-link" href="#/shop/new-arrivals">NEW ARRIVALS</a>
+            <a class="cat-link" href="#/shop/tees">TEES</a>
+            <a class="cat-link" href="#/shop/sweats">SWEATS</a>
+            <a class="cat-link" href="#/shop/headwear">HEADWEAR</a>
+            <a class="cat-link" href="#/shop/outerwear">OUTERWEAR</a>
+            <a class="cat-link" href="#/shop/knits">KNITS</a>
+            <a class="cat-link" href="#/shop/tops-shirts">TOPS &amp; SHIRTS</a>
+            <a class="cat-link" href="#/shop/shorts">SHORTS</a>
+            <a class="cat-link" href="#/shop/pants">PANTS</a>
+            <a class="cat-link" href="#/shop/denim">DENIM</a>
+            <a class="cat-link" href="#/shop/accessories">ACCESSORIES</a>
+            <a class="cat-link" href="#/shop/sunglasses">SUNGLASSES</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="page-body" role="main">
+        <section class="content content--full" id="appContent" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
