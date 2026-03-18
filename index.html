@@ -4,19 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Vile Coeurs</title>
-    <link rel="icon" href="/assets/logo-lockup.png" />
-    <link rel="preload" as="image" href="/assets/logo-lockup.png" />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="icon" href="assets/logo-lockup.png" />
+    <link rel="preload" as="image" href="assets/logo-lockup.png" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <div class="page">
       <header class="site-header" aria-label="Header navigation">
         <div class="header-row header-row--top">
-          <button type="button" class="logo" id="headerLogoLink" aria-label="Vile Coeurs logo">
+          <button type="button" class="logo" id="logo" aria-label="Vile Coeurs logo">
             <img
               id="headerLogo"
               class="logo-img"
-              src="/assets/logo-lockup.png"
+              src="assets/logo-lockup.png"
               alt="Vile Coeurs"
               decoding="async"
               fetchpriority="high"
@@ -31,8 +31,8 @@
 
           <nav class="nav-right" aria-label="Utility">
             <a class="nav-link" href="#/search">SEARCH</a>
-            <a class="nav-link" href="#/currency">CA/S</a>
-            <a class="nav-link" href="#/bag">BAG</a>
+            <button type="button" class="nav-link nav-link--btn" id="currencyToggle" aria-label="Toggle currency">CA$</button>
+            <a class="nav-link" href="#/bag">BAG<span class="bag-count" id="bagCount"></span></a>
           </nav>
         </div>
 
@@ -57,8 +57,31 @@
       <main class="page-body" role="main">
         <section class="content content--full" id="appContent" aria-live="polite"></section>
       </main>
+      <footer class="site-footer">
+        <p class="footer-brand">VILE COEURS</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a>
+          <a href="mailto:contact@vilecoeurs.com" class="footer-link">Contact</a>
+        </nav>
+      </footer>
     </div>
+    <div class="cart-panel-backdrop" id="cartPanelBackdrop" aria-hidden="true"></div>
+    <aside class="cart-panel" id="cartPanel" aria-label="Cart panel">
+      <button type="button" class="cart-panel-close" id="cartPanelClose" aria-label="Close cart">×</button>
+      <h2 class="cart-panel-title">BAG</h2>
+      <div class="cart-panel-items" id="cartPanelItems"></div>
+      <div class="cart-panel-footer">
+        <div class="cart-panel-total-row">
+          <span>Total</span>
+          <span id="cartPanelTotal" data-price-cad="0">CA$0</span>
+        </div>
+        <button type="button" class="cart-panel-btn cart-panel-btn--dark" id="cartPanelCheckout">CHECKOUT</button>
+        <button type="button" class="cart-panel-btn cart-panel-btn--outline" id="cartPanelContinue">CONTINUE SHOPPING</button>
+      </div>
+    </aside>
 
-    <script src="/app.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
   </body>
 </html>
